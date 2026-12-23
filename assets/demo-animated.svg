@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" rx="18" fill="#0b1020"/>
+<circle cx="45" cy="42" r="10" fill="#f87171"/><circle cx="80" cy="42" r="10" fill="#fbbf24"/><circle cx="115" cy="42" r="10" fill="#34d399"/>
+<text x="150" y="50" font-family="monospace" font-size="20" fill="#94a3b8">portalpass — terminal</text>
+<g font-family="monospace" font-size="25">
+<text x="50" y="115" fill="#7dd3fc">$ portalpass fit photo.jpg --preset passport-photo</text>
+<text x="50" y="170" fill="#34d399">[PASS] photo.jpg -&gt; 600x600, 118.4 KB / 240 KB max</text>
+<text x="50" y="220" fill="#7dd3fc">$ portalpass batch ./applicants --preset signature</text>
+<text x="50" y="275" fill="#34d399">[PASS] 42/42 ready to upload</text>
+<text x="50" y="325" fill="#f8fafc">Your ID photo never leaves your machine.</text>
+</g>
+<rect x="50" y="88" width="1100" height="34" fill="#0b1020"><animate attributeName="x" values="50;1150" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
